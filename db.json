@@ -1,0 +1,163 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "White Shirt",
+      "category": "Men",
+      "price": 1299,
+      "description": "cotton shirt for office and casual days.",
+      "image": "https://imgs.search.brave.com/Cl6hS-y06clRnHmCSykZ3WdNt81qTIsa_yABJ5LnwQ4/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9yYW1y/YWpjb3R0b24uaW4v/Y2RuL3Nob3AvZmls/ZXMvMV85NDA5YWNk/NC05N2E0LTQ2ZjYt/ODBhNS1jYjUwOWIy/MjAyMWMuanBnP3Y9/MTc3OTc5MTYxOSZ3/aWR0aD0xMDgw",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Denim Jeans",
+      "category": "Men",
+      "price": 1799,
+      "description": "Stretch denim with a slim fit.",
+      "image": "https://imgs.search.brave.com/G9QKd4bNMS-XVIPBiZffcmTX06hICN9wELiea97YPhI/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/bm9zdHJ1bWZhc2hp/b24uY29tL2Nkbi9z/aG9wL2ZpbGVzL2lt/Z185NzgxMi5qcGc_/dj0xNzc2MjMwNDcw/JndpZHRoPTE1MDA",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Printed Polo T-Shirt",
+      "category": "Men",
+      "price": 899,
+      "description": "Soft polo with a clean printed pattern.",
+      "image": "https://imgs.search.brave.com/iHbIqJjqTeLxL5giA7g4u0_6U8Tj6J8cl1-4GTnRdTw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly92ZWly/ZG8uaW4vY2RuL3No/b3AvZmlsZXMvMV8x/Mzk5NzY2Zi01NDdk/LTQwMDItOThiZS1k/NmQ1Y2IyZmZhOGUu/anBnP3Y9MTc1NDU0/NDA5OA",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Floral Summer Dress",
+      "category": "Women",
+      "price": 2199,
+      "description": "Light floral dress.",
+      "image": "https://imgs.search.brave.com/uadOsmk8_rgSOYVGX1zrAcYxPJzNQuPCt0XKj5Tl96Q/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuYmxvb21pbmdk/YWxlc2Fzc2V0cy5j/b20vaXMvaW1hZ2Uv/QkxNL3Byb2R1Y3Rz/LzUvb3B0aW1pemVk/LzE2MTE2Nzg1X2Zw/eC50aWY_JDIwMTRf/QlJPV1NFX0ZBU0hJ/T04kJnFsdD04MCww/JnJlc01vZGU9c2hh/cnAyJm9wX3VzbT0x/Ljc1LDAuMywyLDAm/Zm10PWpwZWcmd2lk/PTM0MiZoZWk9NDI4",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "High Waist Palazzo",
+      "category": "Women",
+      "price": 1099,
+      "description": "Flowy palazzo pants with an elastic high waist.",
+      "image": "https://imgs.search.brave.com/J1BTFpRR13UnZf818DPdZLcg8nrSiuSdLBdlCe8I4T4/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/ZGFrb3Rhc3RvbmVi/b3V0aXF1ZS5jb20v/Y2RuL3Nob3AvcHJv/ZHVjdHMvaW1hZ2Vf/YzIwMDgyZmEtNjIy/Yy00MjQ0LTk0Mjct/NGQzYzJmNzFmYTgx/XzEyMDB4LmpwZz92/PTE2NDczNzE4NDc",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Cotton Kurti",
+      "category": "Women",
+      "price": 999,
+      "description": "Everyday straight kurti .",
+      "image": "https://imgs.search.brave.com/tp_lN8c5mZ5zwsO4xr2v5v5PfztjODEiRy1zZss1vXE/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hc3Nl/dHMyLmFuZGFhemZh/c2hpb24uY29tL21l/ZGlhL2NhdGFsb2cv/cHJvZHVjdC9jYWNo/ZS8xL2ltYWdlLzUw/MHg3NTAvYTEyNzgx/YTdmMmNjYjNkNjYz/ZjdmZDAxZTFiZDJl/NGUvbS91L211c3Rh/cmQteWVsbG93LXN0/cmFpZ2h0LXByaW50/ZWQtY290dG9uLWt1/cnRpLWxrdjAwMjcy/MC0xLmpwZw",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Kids Graphic Tee",
+      "category": "Kids",
+      "price": 499,
+      "description": "Bright graphic tee made from breathable cotton.",
+      "image": "https://imgs.search.brave.com/bqFwcSOPYmHYLpl64CDCztBD3CQ9ERAjtlwhE7_lEQw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9qYW1l/c2JhcmsudXMvY2Ru/L3Nob3AvZmlsZXMv/UktTMjUxNTdTUFIz/LTEuanBnP2Nyb3A9/Y2VudGVyJmhlaWdo/dD0xNTAwJnY9MTc1/OTk0MDMxNyZ3aWR0/aD0xNTAw",
+      "sizes": [
+        "4-5Y",
+        "6-7Y",
+        "8-9Y"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Kids Denim Shorts",
+      "category": "Kids",
+      "price": 649,
+      "description": "Comfortable denim shorts with adjustable waist.",
+      "image": "https://imgs.search.brave.com/KeaMUSFewpe7jG5nPiGLYxWss4IT9WgPhZPHS7ZNtRo/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NzFOeFg1UjE3NUwu/anBn",
+      "sizes": [
+        "4-5Y",
+        "6-7Y",
+        "8-9Y"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Kids Party Frock",
+      "category": "Kids",
+      "price": 1199,
+      "description": "Pretty frock with net layers for parties.",
+      "image": "https://imgs.search.brave.com/ZYqvKsV5xh5PXuDuHd9D8juEMWfEy4VjETAOh0hH0Po/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9saWFu/ZGxpLmluL2Nkbi9z/aG9wL2ZpbGVzL0xJ/RkcyMDJFTFNJXzYw/MHguanBnP3Y9MTc5/Mzg1ODk1OA",
+      "sizes": [
+        "4-5Y",
+        "6-7Y",
+        "8-9Y"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Leather Belt",
+      "category": "Accessories",
+      "price": 599,
+      "description": "Genuine leather belt with a matte metal buckle.",
+      "image": "https://imgs.search.brave.com/IB0RLsBiZ3hEFtYiDLKUm1aEbkBTq_t4R1A8ZaAGIwA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hemJl/bHQuY29tL2Nkbi9z/aG9wL3Byb2R1Y3Rz/L01lcmxvdENsYXNz/aWNfMTYwMHguanBn/P3Y9MTYxNDI3Njk2/Mg",
+      "sizes": [
+        "Free Size"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Canvas Tote Bag",
+      "category": "Accessories",
+      "price": 749,
+      "description": "Roomy canvas tote for college and shopping.",
+      "image": "https://imgs.search.brave.com/-eFqMB_E4jjAIw3oPRiFz4roOGTzxc0LDO1sreO18eo/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NTE3MXYyMy1kOUwu/anBn",
+      "sizes": [
+        "Free Size"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Sunglasses",
+      "category": "Accessories",
+      "price": 1499,
+      "description": "UV protected aviator glasses with a light frame.",
+      "image": "https://imgs.search.brave.com/gTffDmkM6G3y3zD1vbM_17Fi937tWK9T1jVykdKfUyk/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NTE2UHFLaTRqdUwu/anBn",
+      "sizes": [
+        "Free Size"
+      ]
+    }
+  ],
+  "cart": [],
+  "wishlist": [],
+  "orders": []
+}
