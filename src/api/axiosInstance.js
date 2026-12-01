@@ -2,7 +2,7 @@ import axios from "axios";
 
 const axiosInstance = axios.create({
     // json-server running locally. Change this to your hosted server url after deploying
-    baseURL: "http://localhost:3000",
+    baseURL: "https://stylo-server.onrender.com",
     timeout: 10000
 })
 
